@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Punkki">
+<meta name="theme-color" content="#0b0910">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<title>Punkki</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #0b0910; position: fixed; inset: 0; width: 100%; height: 100%; overflow: hidden;
+    overscroll-behavior: none; touch-action: none; user-select: none; -webkit-user-select: none;
+    -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: none;
+  }
+  /* page background = tab-bar colour (INK): any strip iOS cuts or leaves below the game reads as the tab bar */
+  canvas {
+    position: fixed; left: 50%; top: 0; transform: translateX(-50%); display: block;
+    image-rendering: pixelated; image-rendering: crisp-edges; touch-action: none; outline: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>self.PUNKKI_BUILD = "1.1.0-78143b4e";</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
